@@ -55,7 +55,7 @@
     "@trpc/server": ">=11.17.0 <12.0.0"
   },
   "devDependencies": {
-    "@trpc/client": "^11.31.4",
+    "@trpc/client": "^11.31.6",
     "@trpc/server": "^11.31.4",
     "@vitest/coverage-v8": "^5.1.2",
     "@webrtc-node/webrtc": "^0.3.2",
