@@ -12,11 +12,11 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@trpc/client": "^11.31.4",
+    "@trpc/client": "^11.36.2",
     "@trpc/server": "^11.31.4",
     "@webrtc-node/trpc-webrtc-link": "0.3.0",
     "@webrtc-node/webrtc": "^0.3.2",
-    "ws": "^8.23.0",
+    "ws": "^8.23.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
