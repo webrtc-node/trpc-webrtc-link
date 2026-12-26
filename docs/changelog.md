@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Updated `@webrtc-node/webrtc` to 1.0 for tests and the example.
+- Documented that the application must close its `RTCPeerConnection`, because an
+  open connection keeps Node.js running since `@webrtc-node/webrtc` 1.0.
+- Resolved the open npm audit advisories in development tooling.
+
 ## [0.3.0] - 2026-11-26
 
 ### Changed
