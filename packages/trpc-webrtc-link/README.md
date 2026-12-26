@@ -141,6 +141,10 @@ handler.close({ closeChannel: true });
 and removes all listeners. The channel is only closed when
 `closeChannel: true` is supplied.
 
+Neither the link nor the handler closes the `RTCPeerConnection`. With
+`@webrtc-node/webrtc` 1.0 or later, an open connection keeps Node.js running, so
+call `peerConnection.close()` when you are done with it.
+
 ## Signaling and reconnect
 
 Use a channel factory when signaling can establish replacement peer
