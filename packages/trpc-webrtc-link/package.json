@@ -61,7 +61,7 @@
     "@webrtc-node/webrtc": "^1.0.0",
     "superjson": "^2.2.7",
     "tsd": "^0.33.0",
-    "tsdown": "^0.23.11",
+    "tsdown": "^0.23.12",
     "vitest": "^5.1.2",
     "zod": "^4.6.7"
   },
